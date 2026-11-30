@@ -9,11 +9,11 @@ the script go with the first commit.
 
 | File | What it is |
 | --- | --- |
-| `headset.json` | codename, name, version (`2026.11.0.dev0`, a calendar version: [docs/releasing.md](docs/releasing.md)), the headset interface it is made for (`1.8`: its stage 1 and installed system will run on overpressure's [headset runtime](https://github.com/overpressure/overpressure/blob/main/docs/runtime.md)) |
-| `tooling/__init__.py` | `HEADSET`: one command (`dev status`) and two window steps (the host tools, *Status*) |
+| `headset.json` | codename, name, version (`2026.11.0.dev0`, a calendar version: [docs/releasing.md](docs/releasing.md)), the headset interface it is made for (`2.0`: overpressure's recovery and its installed system run on overpressure's [headset runtime](https://github.com/overpressure/overpressure/blob/main/docs/runtime.md)) |
+| `tooling/__init__.py`, `tooling/development/devloop.py` | `HEADSET`: one command (`dev status`) and two window steps (the host tools, *Status*); its tooling in folders by role, as the PICO 4's |
 | `tooling/localconfig.py`, `env.example` | its `.env` settings: overpressure's `DeviceSettings` with its own key prefix |
 | `tooling/doctor.py` | its checks for `overpressure doctor`, from the shared ones |
-| `tests/` | host tests of the above |
+| `tests/` | host tests of the above, in the same folders |
 | `README.md` | the owners' page, in the [headset README template](https://github.com/overpressure/overpressure/blob/main/docs/headset-readme-template.md)'s form, every row ❔ |
 | `CLAUDE.md`, `docs/` | the developers' guidance and documents, releasing included |
 | `.github/` | CI against overpressure's `main` through its shared [headset-ci.yml](https://github.com/overpressure/overpressure/blob/main/.github/workflows/headset-ci.yml) (tests on Windows, Linux and macOS, ruff, ty, the docs and README check, the private-data scan, shellcheck, actionlint), the release on a tag through its [headset-release.yml](https://github.com/overpressure/overpressure/blob/main/.github/workflows/headset-release.yml), issue forms, the pull request template, CODEOWNERS |
