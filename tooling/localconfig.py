@@ -10,7 +10,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from overpressure.api.v1 import localconfig as _base
+from overpressure.api.v2 import localconfig as _base
 
 
 @dataclass
