@@ -9,7 +9,7 @@ the script go with the first commit.
 
 | File | What it is |
 | --- | --- |
-| `headset.json` | codename, name, version (`2026.11.0.dev0`, a calendar version: [docs/releasing.md](docs/releasing.md)), the headset interface it is made for (`2.0`: overpressure's recovery and its installed system run on overpressure's [headset runtime](https://github.com/overpressure/overpressure/blob/main/docs/runtime.md)) |
+| `headset.json` | codename, name, version (`2026.11.0.dev0`, a calendar version: [docs/releasing.md](docs/releasing.md)), the headset interface it is made for (`2.0`: overpressure's recovery and its installed system run on overpressure's [headset runtime](https://github.com/overpressure/overpressure/blob/main/docs/runtime.md)), and its flavours, the systems its install can build (`steamos`; with a second one, the install asks which: [flavours](https://github.com/overpressure/overpressure/blob/main/docs/adding-a-headset.md#flavours)) |
 | `tooling/__init__.py`, `tooling/development/devloop.py` | `HEADSET`: one command (`dev status`) and two window steps (the host tools, *Status*); its tooling in folders by role, as the PICO 4's |
 | `tooling/localconfig.py`, `env.example` | its `.env` settings: overpressure's `DeviceSettings` with its own key prefix |
 | `tooling/doctor.py` | its checks for `overpressure doctor`, from the shared ones |
