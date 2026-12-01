@@ -126,4 +126,4 @@ Questions and quick help: the [My Headset room](https://matrix.to/#/#overpressur
 ## For developers
 
 How it works, how it is built and how it is tested: [docs/](docs/), starting with
-[CLAUDE.md](CLAUDE.md) and [docs/releasing.md](docs/releasing.md).
+[CLAUDE.md](CLAUDE.md) and [docs/develop/releasing.md](docs/develop/releasing.md).
