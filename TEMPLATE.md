@@ -15,8 +15,8 @@ the script go with the first commit.
 | `tooling/doctor.py` | its checks for `overpressure doctor`, from the shared ones |
 | `tests/` | host tests of the above, in the same folders |
 | `README.md` | the owners' page, in the [headset README template](https://github.com/overpressure/overpressure/blob/main/docs/reference/headset-readme-template.md)'s form, every row ❔ |
-| `CLAUDE.md` | the developers' guidance |
-| `docs/` | the documents, in the four parts of every overpressure repository: `use/` (owners), `internals/` (how it works), `develop/` (contributors, [releasing](docs/develop/releasing.md) included), `reference/` (facts to look up); [docs/README.md](docs/README.md) indexes the parts and each folder's `README.md` its documents, with `{{...}}` rows where there are none yet |
+| `AGENTS.md`, `CLAUDE.md` | the guide for coding agents and developers: what the headset is, its commands, layout, hard rules and hardware workflow, with links into `docs/`; `CLAUDE.md` is a symbolic link to it |
+| `docs/` | the documents, in the four parts of every overpressure repository: `use/` (owners), `internals/` (how it works), `develop/` (contributors: [the repository](docs/develop/layout.md), [working on the headset](docs/develop/hardware.md), [releasing](docs/develop/releasing.md)), `reference/` (facts to look up); [docs/README.md](docs/README.md) indexes the parts and each folder's `README.md` its documents, with `{{...}}` rows where there are none yet |
 | `.github/` | CI against overpressure's `main` through its shared [headset-ci.yml](https://github.com/overpressure/overpressure/blob/main/.github/workflows/headset-ci.yml) (tests on Windows, Linux and macOS, ruff, ty, the docs and README check, the private-data scan, shellcheck, actionlint), the release on a tag through its [headset-release.yml](https://github.com/overpressure/overpressure/blob/main/.github/workflows/headset-release.yml), issue forms, the pull request template, CODEOWNERS |
 | `.gitattributes`, `.editorconfig`, `.gitignore`, `cliff.toml`, `LICENSE` | line endings and `headset.json`'s `export-subst`, the changelog's setup, the Unlicense |
 

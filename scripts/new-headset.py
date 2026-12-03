@@ -51,7 +51,8 @@ def main(argv: list[str]) -> int:
     me = Path(__file__).resolve()
     guide = ROOT / "TEMPLATE.md"
     for path in tracked():
-        if path.resolve() in (me, guide.resolve()) or not path.is_file():
+        # A symbolic link (CLAUDE.md, to AGENTS.md) changes with its target and stays a link.
+        if path.resolve() in (me, guide.resolve()) or path.is_symlink() or not path.is_file():
             continue
         try:
             text = path.read_bytes().decode("utf-8")
